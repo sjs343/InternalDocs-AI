@@ -1,8 +1,0 @@
-# Installed on top of requirements.txt for local dev/CI. A stricter
-# production image would only install requirements.txt and run tests in a
-# separate CI stage — kept merged here for simplicity, since this project
-# already ships one image for both dev and (eventually) deployment.
--r requirements.txt
-pytest>=8.0.0,<9.0.0
-pytest-cov>=5.0.0,<6.0.0
-reportlab>=4.0.0,<5.0.0  # test-only: generates an in-memory PDF fixture
