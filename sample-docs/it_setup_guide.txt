@@ -1,0 +1,15 @@
+IT Setup Guide
+
+Password Resets
+To reset your company password, visit password.company.internal and follow the
+self-service reset flow. Passwords must be at least 12 characters and rotate
+every 90 days.
+
+VPN Access
+Install the company VPN client from software.company.internal/vpn. Use your
+employee ID as the username. VPN access is required to reach internal tools
+when working remotely.
+
+Laptop Requests
+New laptop requests are submitted through the IT ticketing portal. Standard
+turnaround time is 5 business days for in-stock models.
